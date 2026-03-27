@@ -35,7 +35,7 @@
 
 <br>
 
-**[`LIVE DEMO`](#-quick-start)**&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;**[`FEATURES`](#-features)**&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;**[`HOW IT WORKS`](#-how-it-works)**&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;**[`KEYBOARD SHORTCUTS`](#-keyboard-shortcuts)**&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;**[`TECH`](#-tech-stack)**
+**[`LIVE DEMO`](https://rajeshkanaka.github.io/Prims-MST-Interactive-Simulation/)**&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;**[`FEATURES`](#-features)**&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;**[`HOW IT WORKS`](#-how-it-works)**&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;**[`KEYBOARD SHORTCUTS`](#-keyboard-shortcuts)**&nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;**[`TECH`](#-tech-stack)**
 
 <br>
 
